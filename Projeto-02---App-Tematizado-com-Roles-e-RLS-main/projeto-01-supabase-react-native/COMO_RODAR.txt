@@ -1,0 +1,4 @@
+1. Apague node_modules e package-lock.json
+2. Rode: npm install
+3. Rode: npm install
+npx expo start --clear
